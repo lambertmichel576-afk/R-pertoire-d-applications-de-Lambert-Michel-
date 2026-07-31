@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.PhotoGallery" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6C5CE7</item>
+        <item name="colorPrimaryDark">#5849c2</item>
+        <item name="colorAccent">#a29bfe</item>
+    </style>
+</resources>
